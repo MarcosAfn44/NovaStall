@@ -7,7 +7,7 @@ import sys
 def main():
     """Run administrative tasks."""
     os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'projeto.settings')
-    try:
+    try:     
         from django.core.management import execute_from_command_line
     except ImportError as exc:
         raise ImportError(
@@ -20,3 +20,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+#@	 -A00000000000000000000000002025-06-05 01:40:44.347867	? ('DJANGO_SETTINGS_MODULE'
